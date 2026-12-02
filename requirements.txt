@@ -1,0 +1,11 @@
+# Runtime dependencies tested on Windows 64-bit with Python 3.14.5.
+pandas==3.0.3
+openpyxl==3.1.5
+python-docx==1.2.0
+PyMuPDF==1.28.0
+PyYAML==6.0.3
+requests==2.34.2
+python-dotenv==1.2.2
+streamlit[pdf]==1.59.2
+streamlit-pdf==1.0.8
+keyring==25.7.0

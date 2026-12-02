@@ -1,0 +1,100 @@
+{
+  "深圳Java开发": {
+    "group_name": "深圳Java开发｜候选人推荐群",
+    "webhook_env": "WECOM_REAL_SHENZHEN_JAVA_WEBHOOK"
+  },
+  "深圳Java工程师": {
+    "alias_of": "深圳Java开发"
+  },
+  "测试交付-上海": {
+    "group_name": "测试交付-上海｜候选人推荐群",
+    "webhook_env": "WECOM_REAL_DELIVERY_SHANGHAI_WEBHOOK"
+  },
+  "测试交付工程师-上海": {
+    "alias_of": "测试交付-上海"
+  },
+  "测试交付工程师": {
+    "alias_of": "测试交付-上海"
+  },
+  "上海测试交付工程师": {
+    "alias_of": "测试交付-上海"
+  },
+  "测试交付-上海｜候选人推荐": {
+    "alias_of": "测试交付-上海"
+  },
+  "解决方案": {
+    "group_name": "解决方案｜候选人推荐群",
+    "webhook_env": "WECOM_REAL_SOLUTION_WEBHOOK"
+  },
+  "售前解决方案": {
+    "alias_of": "解决方案"
+  },
+  "AI管培生": {
+    "group_name": "AI管培生｜候选人推荐群",
+    "webhook_env": "WECOM_REAL_AI_TRAINEE_WEBHOOK"
+  },
+  "AI智能测试管培生": {
+    "alias_of": "AI管培生"
+  },
+  "AI管培生｜CEO带教": {
+    "alias_of": "AI管培生"
+  },
+  "招投标": {
+    "group_name": "招投标｜候选人推荐群",
+    "webhook_env": "WECOM_REAL_BIDDING_WEBHOOK"
+  },
+  "招投标专员": {
+    "alias_of": "招投标"
+  },
+  "U99测试实习生": {
+    "group_name": "U99测试实习生｜候选人推荐群",
+    "webhook_env": "WECOM_REAL_U99_TEST_INTERN_WEBHOOK"
+  },
+  "U99测试实习生-本月度剩余5个HC": {
+    "alias_of": "U99测试实习生"
+  },
+  "测试实习生": {
+    "alias_of": "U99测试实习生"
+  },
+  "驻场华为测试经理": {
+    "group_name": "驻场华为测试经理｜候选人推荐群",
+    "webhook_env": "WECOM_REAL_HUAWEI_TEST_MANAGER_WEBHOOK"
+  },
+  "华为测试经理": {
+    "alias_of": "驻场华为测试经理"
+  },
+  "驻场武汉部队开发交付": {
+    "group_name": "驻场武汉部队开发交付｜候选人推荐群",
+    "webhook_env": "WECOM_REAL_WUHAN_DELIVERY_WEBHOOK"
+  },
+  "驻场武汉部队开发交付-待offer2": {
+    "alias_of": "驻场武汉部队开发交付"
+  },
+  "武汉部队开发交付": {
+    "alias_of": "驻场武汉部队开发交付"
+  },
+  "广州测试交付": {
+    "group_name": "广州测试交付｜候选人推荐群",
+    "webhook_env": "WECOM_REAL_GUANGZHOU_DELIVERY_WEBHOOK"
+  },
+  "广州测试交付-即将终试1": {
+    "alias_of": "广州测试交付"
+  },
+  "测试交付-广州": {
+    "alias_of": "广州测试交付"
+  },
+  "销售运营实习生": {
+    "group_name": "销售运营实习生｜候选人推荐群",
+    "webhook_env": "WECOM_REAL_SALES_OPERATIONS_INTERN_WEBHOOK"
+  },
+  "销售运营": {
+    "alias_of": "销售运营实习生"
+  },
+  "中级测试工程师": {
+    "group_name": "中级测试工程师｜候选人推荐群",
+    "webhook_env": "WECOM_REAL_MID_TEST_ENGINEER_WEBHOOK"
+  },
+  "中级测试工程师-上海": {
+    "alias_of": "中级测试工程师"
+  }
+}

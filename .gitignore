@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.streamlit/secrets.toml
+
+# V2 runtime state and logs
+data/
+logs/
+backups/
+*.db
+*.db-shm
+*.db-wal
+
+# Candidate files and generated workbooks are local data, not source code
+00_岗位手册/
+01_待筛简历/
+02_输出结果/
+03_已处理简历/
+outputs/
+tmp/
+work/
+dist/

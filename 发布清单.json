@@ -1,0 +1,236 @@
+{
+  "release": "Testin_HR筛选助手_V2_20261202",
+  "created_at": "2026-12-02T10:11:28+08:00",
+  "privacy": {
+    "business_data": "empty",
+    "candidate_pdfs": 0,
+    "databases": 0,
+    "credentials": 0,
+    "full_wecom_webhooks": 0
+  },
+  "scan": {
+    "files": 43,
+    "workbooks": 2,
+    "text_files_scanned": 41,
+    "pdfs": 0,
+    "databases": 0,
+    "webhook_urls": 0
+  },
+  "files": [
+    {
+      "path": ".env.example",
+      "size": 808,
+      "sha256": "a97df0b6e09ec60650b20441b00284b266306474e17bde450a7d4e67b2543b09"
+    },
+    {
+      "path": ".gitignore",
+      "size": 342,
+      "sha256": "6e482d487a77b89f2c215725a3f4f708c10f11c837898e78fe3b2cefd9e2406d"
+    },
+    {
+      "path": "00_岗位手册/【工作手册】兼职招聘.xlsx",
+      "size": 1176328,
+      "sha256": "955f43d0e698621ed1082bee465281092a76d81cf6e93852424fa916b90d4c2c"
+    },
+    {
+      "path": "00_岗位手册/【工作手册】兼职招聘_企微测试.xlsx",
+      "size": 1178465,
+      "sha256": "1da9947ecab6b1fe09723b0e6884004610160bbb392f7c3a54ca5f4bc6233afa"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 15727,
+      "sha256": "f3cfd637a14d422783bc24392629bd3b06fa60d9b1de647e9784aba79d3e88ed"
+    },
+    {
+      "path": "config/job_groups.real.json",
+      "size": 2977,
+      "sha256": "291e919732fb18f93ac6b8349e822897aa017da9f5c2039364c9fe20ea29deba"
+    },
+    {
+      "path": "config/job_groups.test.json",
+      "size": 2861,
+      "sha256": "03a7f202ce74c4c0d442f81a7d183ba2479b402846519106ead1bfef7e470d4b"
+    },
+    {
+      "path": "config.yaml",
+      "size": 3789,
+      "sha256": "12508e374d137f6bf43d99ee4633a0127fc8ead46383a4e410aa3dd8a40eb3ab"
+    },
+    {
+      "path": "docs/V2_ONLY_MIGRATION_REPORT.md",
+      "size": 10182,
+      "sha256": "8ab0edde47e35b28eb4c81fc7f95d60c02b7e581115b8df2786eb3ff7505b21f"
+    },
+    {
+      "path": "docs/V2_交付部署说明.md",
+      "size": 4903,
+      "sha256": "3fbeef51208561c10cf1b09abd78dd6919e73df17b55a12be56235361e7bc842"
+    },
+    {
+      "path": "docs/V2_需求与配置说明.md",
+      "size": 8446,
+      "sha256": "2be478e4d35151d48fa33fdec2cca3e1f6cbccd05486278546a425a273802929"
+    },
+    {
+      "path": "README.md",
+      "size": 6247,
+      "sha256": "c4f54811948bb4cd3feaff4c7e6cc41b3c58852363892622e3982b11eefcd735"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "size": 34,
+      "sha256": "1438527233ce7beb1cdf4a046b8b5d38f140bd77217ef4df17d5592989d3ec15"
+    },
+    {
+      "path": "requirements-lock.txt",
+      "size": 1201,
+      "sha256": "437e39adf5f43fd054931a335747b5c9f313cfbe27410ab07335dbcfb08c47b5"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 245,
+      "sha256": "5290f12602f5f30ca03193ff4e31c4c5df0f9421f120c3b061a8658ee3e17136"
+    },
+    {
+      "path": "run_v2.bat",
+      "size": 3720,
+      "sha256": "e4dd237635002287a6662c505106f850e7b0b5fd74ca50724e34ebf6c2fbd192"
+    },
+    {
+      "path": "tests/test_ai_integration.py",
+      "size": 32090,
+      "sha256": "565b8ef37df95a68f0b4206f82bb5641d1051f04147c975f13473da337bc293d"
+    },
+    {
+      "path": "tests/test_data_integrity.py",
+      "size": 5211,
+      "sha256": "f65502cae60b4ba14315764fb193973e40a8c41b899bd4692238ee8299525679"
+    },
+    {
+      "path": "tests/test_v2_app.py",
+      "size": 13408,
+      "sha256": "176c8f851b591a38943ccd6c49c6b253dc1a345782c3a949de07252f67a91c9b"
+    },
+    {
+      "path": "tests/test_v2_core.py",
+      "size": 36351,
+      "sha256": "b9cd54ee667d7759be231fe5f28899ea20c1cdb0d0872154f3e921f5b35f12f5"
+    },
+    {
+      "path": "tools/build_release.py",
+      "size": 9968,
+      "sha256": "99cd2e81eb9430e6b7fc63b5cc519cc427d008f1225b9624a9ba6940e64a9bf5"
+    },
+    {
+      "path": "tools/validate_release.py",
+      "size": 4156,
+      "sha256": "7a036712b336b98c7097b276ea638efb4e64c5f8d74557a29f690c5f906a0709"
+    },
+    {
+      "path": "v2/__init__.py",
+      "size": 105,
+      "sha256": "1e67b1a9609b3dbbf9d183d107da59885b597e036c376358ccf281d8136edded"
+    },
+    {
+      "path": "v2/ai_client.py",
+      "size": 5572,
+      "sha256": "93e8495c577099d49ec1e94e55668a11a3eff1bf3da64c3e2fcb36c5cdb29698"
+    },
+    {
+      "path": "v2/ai_evaluator.py",
+      "size": 7931,
+      "sha256": "946fc9cb72efa6297eabcf23aa5b803b41880243ff109a988271ea169f61c24b"
+    },
+    {
+      "path": "v2/ai_prompts.py",
+      "size": 7342,
+      "sha256": "63f28156e7f5fed21d033661196cf65a0e750d6f76b4e1fd51cd9a2f95411c7d"
+    },
+    {
+      "path": "v2/ai_redaction.py",
+      "size": 3855,
+      "sha256": "354d8ea5342e7e7cddffe40e5fb236759b50450bc5a37fed5fbcefb39c85cb56"
+    },
+    {
+      "path": "v2/ai_validation.py",
+      "size": 17076,
+      "sha256": "3589c853104ebed618297fa749efd8e11d2c9433fc6700d946b700e6998454b4"
+    },
+    {
+      "path": "v2/config.py",
+      "size": 1656,
+      "sha256": "e51ff5b9e421c11f2ea9f4d95e73a505bac3c521ad3024f7a3c25a0e341a0072"
+    },
+    {
+      "path": "v2/database.py",
+      "size": 25550,
+      "sha256": "d39e4737bed21d487d6578c4a12c12a1c8e539d002fe364377fd52f7bbc21af6"
+    },
+    {
+      "path": "v2/excel_writer.py",
+      "size": 22874,
+      "sha256": "32f061fea1aeb200160732e88f46d3e0ccad2b5e9b7fd93c07017f581226441b"
+    },
+    {
+      "path": "v2/job_handbook.py",
+      "size": 11013,
+      "sha256": "f050a4eba32eaee4cff033a95318e780c9cd072d5483185bd4a14b1aebe92ec3"
+    },
+    {
+      "path": "v2/job_rules.py",
+      "size": 8067,
+      "sha256": "4a2368859ae0bd0bbf8a1c58766fac4252143f53bdffbf86ea053d20ae1870e8"
+    },
+    {
+      "path": "v2/logging_utils.py",
+      "size": 2259,
+      "sha256": "d24c1b2b65b7c1ceb8942beb0a7c2d0bff4e931aa8acbf4176b8b014bff35da4"
+    },
+    {
+      "path": "v2/migration.py",
+      "size": 20260,
+      "sha256": "d8f6bc6e30debb96639c915844d24664862bb2a903b69fc987039b4357cae4b4"
+    },
+    {
+      "path": "v2/recommendation.py",
+      "size": 2189,
+      "sha256": "79040066cbb8bf3721aa6e3410248b07f01f1a10021eafe31bce631769b28e5d"
+    },
+    {
+      "path": "v2/resume_parser.py",
+      "size": 27571,
+      "sha256": "32e72ae3ae7e95f1c967d9e415d0b8467877b80f9ff35a7cee7c997a59175f84"
+    },
+    {
+      "path": "v2/security.py",
+      "size": 3186,
+      "sha256": "057b51a0739326cc3d59d81c94258488567c18f9a09f182fdeedfa5e2b8cc040"
+    },
+    {
+      "path": "v2/service.py",
+      "size": 139614,
+      "sha256": "ea6d316e2cf0e1c25d5217805e7c9ec7a6d0f580564b1d8b4885a284f869dba1"
+    },
+    {
+      "path": "v2/wecom.py",
+      "size": 14553,
+      "sha256": "e6e10ae972836ff55d3d9027a97d5fd6c06efef9d5510feb1d52985603080480"
+    },
+    {
+      "path": "v2_app.py",
+      "size": 73920,
+      "sha256": "c60c8c4b3f2739e17839e2da1a29458b3f7086245ba339f4b4491c0394303d3d"
+    },
+    {
+      "path": "V2_操作指南.md",
+      "size": 21703,
+      "sha256": "299c1341b5c2fbd52bb85680f351a9b25e8375c1f3e1b692f39ba5d8fc788740"
+    },
+    {
+      "path": "交付清单.md",
+      "size": 1714,
+      "sha256": "c76ef5e211972ad12c43aca800d18243591c085aa6e75a088b998e0811332451"
+    }
+  ]
+}
